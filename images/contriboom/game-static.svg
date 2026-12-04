@@ -374,10 +374,6 @@
 <rect x="1150" y="116" width="20" height="20" rx="3" fill="#eff2f5"/>
 <rect x="1150" y="138" width="20" height="20" rx="3" fill="#eff2f5"/>
 </g><g id="contributions">
-<g data-cell="0,4"><title>2025-12-04: 5 contributions</title>
-<rect x="6" y="94" width="20" height="20" rx="3" fill="#2da44e"/>
-<path d="M9 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
-</g>
 <g data-cell="0,5"><title>2025-12-05: 2 contributions</title>
 <rect x="6" y="116" width="20" height="20" rx="3" fill="#aceebb"/>
 <path d="M9 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
