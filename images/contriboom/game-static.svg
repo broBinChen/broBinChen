@@ -374,16 +374,12 @@
 <rect x="1150" y="116" width="20" height="20" rx="3" fill="#eff2f5"/>
 <rect x="1150" y="138" width="20" height="20" rx="3" fill="#eff2f5"/>
 </g><g id="contributions">
-<g data-cell="0,3"><title>2025-12-10: 8 contributions</title>
-<rect x="6" y="72" width="20" height="20" rx="3" fill="#116329"/>
-<path d="M9 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
-</g>
 <g data-cell="0,5"><title>2025-12-12: 1 contributions</title>
 <rect x="6" y="116" width="20" height="20" rx="3" fill="#aceebb"/>
 <path d="M9 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="2,1"><title>2025-12-22: 2 contributions</title>
-<rect x="50" y="28" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="50" y="28" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M53 31h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="3,2"><title>2025-12-30: 5 contributions</title>
@@ -391,7 +387,7 @@
 <path d="M75 53h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="4,3"><title>2026-01-07: 2 contributions</title>
-<rect x="94" y="72" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="94" y="72" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M97 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="4,4"><title>2026-01-08: 3 contributions</title>
@@ -399,15 +395,15 @@
 <path d="M97 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="5,5"><title>2026-01-16: 4 contributions</title>
-<rect x="116" y="116" width="20" height="20" rx="3" fill="#4ac26b"/>
+<rect x="116" y="116" width="20" height="20" rx="3" fill="#2da44e"/>
 <path d="M119 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="6,2"><title>2026-01-20: 6 contributions</title>
-<rect x="138" y="50" width="20" height="20" rx="3" fill="#2da44e"/>
+<rect x="138" y="50" width="20" height="20" rx="3" fill="#116329"/>
 <path d="M141 53h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="6,3"><title>2026-01-21: 2 contributions</title>
-<rect x="138" y="72" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="138" y="72" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M141 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="7,4"><title>2026-01-29: 5 contributions</title>
@@ -415,7 +411,7 @@
 <path d="M163 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="7,5"><title>2026-01-30: 2 contributions</title>
-<rect x="160" y="116" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="160" y="116" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M163 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="9,4"><title>2026-02-12: 1 contributions</title>
@@ -471,7 +467,7 @@
 <path d="M691 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="33,2"><title>2026-07-28: 4 contributions</title>
-<rect x="732" y="50" width="20" height="20" rx="3" fill="#4ac26b"/>
+<rect x="732" y="50" width="20" height="20" rx="3" fill="#2da44e"/>
 <path d="M735 53h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="33,4"><title>2026-07-30: 1 contributions</title>
@@ -495,11 +491,11 @@
 <path d="M801 119h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="37,1"><title>2026-08-24: 2 contributions</title>
-<rect x="820" y="28" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="820" y="28" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M823 31h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="37,3"><title>2026-08-26: 4 contributions</title>
-<rect x="820" y="72" width="20" height="20" rx="3" fill="#4ac26b"/>
+<rect x="820" y="72" width="20" height="20" rx="3" fill="#2da44e"/>
 <path d="M823 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="37,4"><title>2026-08-27: 1 contributions</title>
@@ -507,7 +503,7 @@
 <path d="M823 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="38,3"><title>2026-09-02: 2 contributions</title>
-<rect x="842" y="72" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="842" y="72" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M845 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="38,4"><title>2026-09-03: 1 contributions</title>
@@ -515,7 +511,7 @@
 <path d="M845 97h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="44,2"><title>2026-10-13: 2 contributions</title>
-<rect x="974" y="50" width="20" height="20" rx="3" fill="#aceebb"/>
+<rect x="974" y="50" width="20" height="20" rx="3" fill="#4ac26b"/>
 <path d="M977 53h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="49,2"><title>2026-11-17: 1 contributions</title>
@@ -523,7 +519,7 @@
 <path d="M1087 53h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="49,3"><title>2026-11-18: 4 contributions</title>
-<rect x="1084" y="72" width="20" height="20" rx="3" fill="#4ac26b"/>
+<rect x="1084" y="72" width="20" height="20" rx="3" fill="#2da44e"/>
 <path d="M1087 75h14" stroke="#fff" stroke-opacity=".16" stroke-linecap="round"/>
 </g>
 <g data-cell="52,2"><title>2026-12-08: 7 contributions</title>
